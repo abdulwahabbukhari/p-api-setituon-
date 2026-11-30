@@ -1,7 +1,7 @@
-# 🌟 AdultColony API
+# 🌟 WAHAB API
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24&height=200&section=header&text=AdultColony%20API&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24&height=200&section=header&text=WAHAB%20API&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35" width="100%"/>
   
   <p align="center">
     <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
@@ -12,15 +12,15 @@
   </p>
   
   <p align="center">
-    <img src="https://img.shields.io/github/stars/Snowball-01/adultcolony-api?style=for-the-badge&color=ff6b6b" alt="Stars"/>
-    <img src="https://img.shields.io/github/forks/Snowball-01/adultcolony-api?style=for-the-badge&color=4ecdc4" alt="Forks"/>
-    <img src="https://img.shields.io/github/issues/Snowball-01/adultcolony-api?style=for-the-badge&color=45b7d1" alt="Issues"/>
+    <img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME/wahab-api?style=for-the-badge&color=ff6b6b" alt="Stars"/>
+    <img src="https://img.shields.io/github/forks/YOUR_GITHUB_USERNAME/wahab-api?style=for-the-badge&color=4ecdc4" alt="Forks"/>
+    <img src="https://img.shields.io/github/issues/YOUR_GITHUB_USERNAME/wahab-api?style=for-the-badge&color=45b7d1" alt="Issues"/>
     <img src="https://img.shields.io/badge/License-ISC-yellow?style=for-the-badge" alt="License"/>
   </p>
 
 [![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE)
 [![Docker](https://img.shields.io/badge/Docker-Ready-blue)](https://hub.docker.com/)
-[![Swagger Docs](https://img.shields.io/badge/API-Swagger-green)](https://adultcolony.site/docs)
+[![Swagger Docs](https://img.shields.io/badge/API-Swagger-green)](https://localhost/docs)
 
   <h3>🚀 Comprehensive Adult Content API Platform</h3>
   <p>A powerful, fast, and reliable API aggregating content from multiple adult platforms with modern architecture and comprehensive documentation.</p>
@@ -69,8 +69,8 @@
 
 ```bash
 # Pull and run the Docker container
-docker pull snowball60/adultcolony-api:latest
-docker run -p 3000:3000 snowball60/adultcolony-api:latest
+docker pull syed-abdul-wahab-bukhari60/wahab-api:latest
+docker run -p 3000:3000 syed-abdul-wahab-bukhari60/wahab-api:latest
 ```
 
 <div align="center">
@@ -88,10 +88,10 @@ docker run -p 3000:3000 snowball60/adultcolony-api:latest
 
 ```bash
 # Clone the repository
-git clone https://github.com/Snowball-01/adultcolony-api.git
+git clone https://github.com/YOUR_GITHUB_USERNAME/wahab-api.git
 
 # Navigate to the project directory
-cd adultcolony-api
+cd wahab-api
 
 # Install dependencies
 npm install
@@ -281,10 +281,10 @@ npm run lint
 <div align="center">
   <p>🤝 <strong>Want to contribute?</strong> We welcome pull requests and issues!</p>
   
-  <a href="https://github.com/Snowball-01/adultcolony-api/fork">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/wahab-api/fork">
     <img src="https://img.shields.io/badge/Fork-Create_Your_Own_Version-blue?style=for-the-badge&logo=github" alt="Fork">
   </a>
-  <a href="https://github.com/Snowball-01/adultcolony-api/issues">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/wahab-api/issues">
     <img src="https://img.shields.io/badge/Issues-Report_Bugs-red?style=for-the-badge&logo=github" alt="Issues">
   </a>
 </div>
@@ -298,10 +298,10 @@ npm run lint
   
   <br><br>
   
-  <p>🤖 <strong>Try our Telegram Bot for easy access to AdultColony API:</strong></p>
+  <p>🤖 <strong>Try our Telegram Bot for easy access to WAHAB API:</strong></p>
   
-  <a href="https://t.me/AdultColonyBot">
-    <img src="https://img.shields.io/badge/AdultColony_Bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="AdultColony Telegram Bot">
+  <a href="https://t.me/YOUR_TELEGRAM_USERNAME">
+    <img src="https://img.shields.io/badge/WAHAB_API_Bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="WAHAB API Telegram Bot">
   </a>
   
   <p><em>✨ Fast access to all API features through an intuitive bot interface</em></p>
@@ -365,16 +365,15 @@ npm run lint
 
 <div align="center">
   <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 20px; padding: 30px; margin: 20px 0; color: white;">
-    <img src="https://i.ibb.co/FLcZFZnQ/photo-3000-08-05-00-00-30-7534884615996047380.jpg" alt="Snowball" width="120" height="120" style="border-radius: 50%; border: 4px solid #ff6b6b;"/>
-    <h3>🌟 Snowball</h3>
+    <h3>🌟 Syed Abdul Wahab Bukhari</h3>
     <p><em>Full Stack Developer & API Architect</em></p>
     <p>🚀 Passionate about creating powerful, scalable APIs</p>
     
 <div>
-      <a href="https://t.me/Snowball_Official" target="_blank">
+      <a href="https://t.me/Syed Abdul Wahab Bukhari_Official" target="_blank">
         <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
       </a>
-      <a href="https://github.com/Snowball-01" target="_blank">
+      <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
       </a>
     </div>
@@ -382,8 +381,8 @@ npm run lint
 </div>
 
 <div align="center">
-  <a href="https://t.me/Snowball_Official">
-    <img src="https://custom-icon-badges.demolab.com/badge/Contact_Developer-Snowball-red?style=for-the-badge&logo=comment-discussion&logoColor=white" alt="Developer">
+  <a href="https://t.me/Syed Abdul Wahab Bukhari_Official">
+    <img src="https://custom-icon-badges.demolab.com/badge/Contact_Developer-Syed Abdul Wahab Bukhari-red?style=for-the-badge&logo=comment-discussion&logoColor=white" alt="Developer">
   </a>
 </div>
 
@@ -394,13 +393,13 @@ npm run lint
 <div align="center">
   <p>If you find this project helpful, please consider:</p>
   
-  <a href="https://github.com/Snowball-01/adultcolony-api">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/wahab-api">
     <img src="https://img.shields.io/badge/⭐_Star-the_Repository-yellow?style=for-the-badge&logo=github" alt="Star">
   </a>
-  <a href="https://github.com/Snowball-01/adultcolony-api/fork">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/wahab-api/fork">
     <img src="https://img.shields.io/badge/🍴_Fork-the_Project-blue?style=for-the-badge&logo=github" alt="Fork">
   </a>
-  <a href="https://github.com/Snowball-01/adultcolony-api/issues">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/wahab-api/issues">
     <img src="https://img.shields.io/badge/🐛_Report-Issues-red?style=for-the-badge&logo=github" alt="Issues">
   </a>
 </div>
@@ -408,12 +407,12 @@ npm run lint
 ---
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=FF5252&center=true&vCenter=true&width=600&lines=AdultColony+API;Comprehensive+Adult+Content+API;Powered+by+Snowball;Fast+and+Reliable;Open+Source" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=FF5252&center=true&vCenter=true&width=600&lines=WAHAB+API;Comprehensive+Adult+Content+API;Powered+by+Syed Abdul Wahab Bukhari;Fast+and+Reliable;Open+Source" alt="Typing SVG">
   
   <br><br>
   
   <p>
-    <sub>Made with ❤️ by <a href="https://t.me/Snowball_Official">Snowball</a></sub>
+    <sub>Made with ❤️ by <a href="https://t.me/Syed Abdul Wahab Bukhari_Official">Syed Abdul Wahab Bukhari</a></sub>
   </p>
   
   <br>
