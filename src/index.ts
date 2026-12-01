@@ -43,10 +43,10 @@ const swaggerOptions = {
       title: "AdultColony API",
       version: pkg.version,
       description:
-        "API for scraping various adult websites.\n\nMade with ❤️ by Snowball",
+        "API for scraping various adult websites.\n\nMade with ❤️ by FULLSTACKWAHAB",
       contact: {
-        name: "Snowball",
-        url: "https://t.me/snowball_official",
+        name: "FULLSTACKWAHAB",
+        url: "https://t.me/FULLSTACKWAHAB",
       },
     },
     tags: [
